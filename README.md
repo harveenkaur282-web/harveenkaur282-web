@@ -65,9 +65,27 @@ A containerized e-commerce platform designed around independently deployable ser
 
 | Project | Result / focus |
 |---|---|
+| [METEORA — National Weather Intelligence](https://github.com/Team-Cerevia/National-weather-intelligence) | Team-built weather-event intelligence platform for the India Meteorological Department problem statement at Smart India Hackathon. Correlates real-world reports and alerts into evidence-backed incidents for disaster-response operators. Detailed project and learning notes below. |
 | [Off-Road Semantic Scene Segmentation](https://github.com/harveenkaur282-web/Semantic-Scene-Segmentation) | Duality AI challenge finalist, among 250+ participants/teams out of 900+. Fine-tuned SegFormer-B2 for pixel-level terrain segmentation; reported test mIoU: **0.5155**. |
 | [Chihuahua vs Muffin — 3LC](https://github.com/harveenkaur282-web/Chihuahua-vs-Muffin-Classification-3LC) | Computer-vision classification using ResNet-18 and 3LC experiment tracking. |
 | [Multi-Vehicle Detection — 3LC](https://github.com/harveenkaur282-web/3LC-Multi-Vehicle-detection-challenge) | Computer-vision challenge work focused on multi-vehicle detection. |
+
+### METEORA — What I Explored and Learned
+
+Working on METEORA gave me exposure to the engineering challenges behind a real-time, data-intensive intelligence platform. The core problem was not simply forecasting weather; it was reconciling noisy, incomplete, and sometimes conflicting reports from multiple sources into useful, traceable incident intelligence.
+
+- **Multi-source ingestion:** explored pipelines for IMD CAP XML alerts, RSS/news feeds, social-media OSINT, Open-Meteo data, and citizen-submitted ground reports. Each source has different formats, reliability levels, and data-quality issues.
+- **Streaming and asynchronous systems:** learned how Redis Streams and Pub/Sub can decouple incoming reports from downstream processing, alongside asynchronous Python services and WebSocket-based live updates.
+- **NLP on noisy real-world text:** explored disaster-event classification across 12 categories, location/entity extraction, negation detection, language filtering, and multilingual sentence embeddings with ONNX Runtime.
+- **Semantic + geospatial correlation:** learned to combine semantic similarity with time windows and Uber H3 Resolution 7 hexagonal indexing to group separate reports that may describe the same incident.
+- **Evidence-based verification:** explored source-trust weighting, supporting and contradicting evidence, confidence scoring, provenance, and explicit states such as `SUPPORTED`, `CONTRADICTED`, `UNVERIFIED`, and `PENDING_REVIEW` rather than forcing every report into a true/false label.
+- **Geospatial data engineering:** gained experience with the concepts behind PostgreSQL, PostGIS, and pgvector for incident persistence, spatial queries, and vector similarity retrieval.
+- **Backend-to-frontend integration:** worked across the architecture involving FastAPI, Pydantic data contracts, real-time WebSockets, and a Next.js GIS command center using MapLibre/Leaflet.
+- **Operational decision support:** explored how incident records become evidence panels, priority indicators, operator-facing AI assistance, and structured CSV/JSON Situation Reports (SITREPs) for response coordination.
+
+**Why it was valuable:** this project brought together data engineering, NLP, vector search, geospatial computing, backend systems, and frontend visualization in one end-to-end problem. It strengthened my understanding of systems that preserve evidence, uncertainty, and source provenance instead of merely generating an answer.
+
+**Stack:** Python 3.12, FastAPI, Pydantic, Redis Streams, PostgreSQL, PostGIS, pgvector, ONNX Runtime, tokenizers, Uber H3, Next.js 15, TypeScript, MapLibre GL, Leaflet, WebSockets, Docker, AWS EC2, Amazon S3, Pytest, Ruff.
 
 ## Additional Projects
 
