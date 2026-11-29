@@ -4,7 +4,7 @@
 
 **B.Tech CSE (AI/ML) | Amity University, Noida (2024–2028)**
 
-I build practical AI systems and software, from RAG and agentic applications to deep-learning projects and cloud deployments. Currently exploring **AI/ML Engineering, Software Engineering, and AWS roles**.
+I build AI engineering systems, multi-agent applications, RAG pipelines, and cloud-native software. My work focuses on **agentic AI, retrieval systems, backend engineering, and AWS cloud development**.
 
 [LinkedIn](https://www.linkedin.com/in/harveen-k-ab8347355) · [GitHub Repositories](https://github.com/harveenkaur282-web?tab=repositories) · [AWS Portfolio](https://github.com/harveenkaur282-web/AWS_proof_of_work_portfolio)
 
@@ -12,53 +12,86 @@ I build practical AI systems and software, from RAG and agentic applications to 
 
 ---
 
-## Main SDE & AI Engineering Projects
+## Featured Projects
 
-| Project | What it does | Technologies |
-|---|---|---|
-| [RepoMind AI](https://github.com/harveenkaur282-web/RepoMind-AI) | Local-first codebase Q&A workspace with BM25 + dense retrieval, ONNX embeddings/reranking, FastAPI, Streamlit, Docker and evaluation scripts. | Python, RAG, ONNX, FastAPI, Docker |
-| [CloudCart — Cloud-Native Microservices](https://github.com/harveenkaur282-web/cloud-native-microservices-app) | E-commerce platform with a FastAPI gateway, domain microservices, PostgreSQL database-per-service, Docker Compose and Kubernetes/NGINX Ingress. | Python, FastAPI, PostgreSQL, Docker, Kubernetes |
-| [Time-Series Stock Analysis](https://github.com/harveenkaur282-web/Data-Driven-Stock-Analysis-using-Time-Series-Models-on-StockGro) | NSE stock analysis and forecasting pipeline comparing statistical and deep-learning models, with volatility analysis, portfolio construction and a dashboard. | Python, ARIMA, Prophet, LSTM, GRU, Transformers |
+These are the three projects I consider the strongest representation of my current engineering work.
 
-## Cloud & AWS Projects
+### 1. [NovaMart — Multi-Agent E-commerce RAG](https://github.com/harveenkaur282-web/Multi-Agent-Ecommerce-RAG)
 
-| Project | What it demonstrates |
+An AWS-based customer-support platform built with the Strands Agents SDK and Amazon Bedrock AgentCore. A central orchestrator routes requests to four specialist agents for inventory, policy retrieval, refunds, and customer communication. It combines parallel retrieval across three Bedrock Knowledge Bases with persistent DynamoDB workflow/session state.
+
+- **Agent architecture:** orchestrator + four specialist agents, with Claude Haiku 4.5 routing and Claude Sonnet 4.5 workers.
+- **AWS engineering:** Bedrock AgentCore Runtime, Memory and Guardrails; DynamoDB; S3/S3 Vectors; CloudWatch and X-Ray.
+- **Reliability and governance:** layered guardrails, rate limiting, kill switch, audit logging, metrics, and adversarial checks.
+- **Validation:** documented **120/120** all-task validation result, plus a **40/40** local Task 2 run.
+
+**Stack:** Python, Strands Agents SDK, Amazon Bedrock, AgentCore, RAG, DynamoDB, S3, CloudWatch, X-Ray, CloudFormation, Streamlit.
+
+### 2. [RepoMind AI](https://github.com/harveenkaur282-web/RepoMind-AI)
+
+A local-first repository intelligence workspace that lets developers ingest a GitHub codebase and ask grounded questions about its code and documentation. It explores hybrid retrieval, neural reranking, local inference, and observable RAG evaluation.
+
+- **Hybrid retrieval:** BM25 sparse search + dense vector search with PostgreSQL/pgvector.
+- **Reranking and inference:** local ONNX embeddings and cross-encoder reranking, with Ollama and API-backed LLM provider options.
+- **Engineering:** asynchronous FastAPI backend, Streamlit workspace, Docker Compose, PostgreSQL, Redis, migrations, and structured event tracking.
+- **Evaluation:** offline datasets and benchmark scripts for inspecting retrieval quality rather than relying on unverified performance claims.
+
+**Stack:** Python, RAG, FastAPI, Streamlit, PostgreSQL, pgvector, BM25, ONNX Runtime, Ollama, Docker.
+
+### 3. [CloudCart — Cloud-Native Microservices Platform](https://github.com/harveenkaur282-web/cloud-native-microservices-app)
+
+A containerized e-commerce platform designed around independently deployable services and a service-owned database architecture.
+
+- **Services:** separate User, Product, Order, and Inventory FastAPI services behind an API Gateway.
+- **Data architecture:** PostgreSQL database-per-service, including JSONB for flexible product catalog data.
+- **Frontend and deployment:** Next.js dashboard, Docker Compose, Kubernetes/Minikube manifests, and NGINX Ingress.
+- **DevOps:** GitHub Actions workflows for CI, security scanning, Kubernetes manifest validation, database checks, and release automation.
+
+**Stack:** Python, FastAPI, Next.js, PostgreSQL, Docker, Kubernetes, NGINX Ingress, GitHub Actions.
+
+---
+
+## Cloud & AWS Engineering
+
+| Project | Focus |
 |---|---|
-| [AWS Proof-of-Work Portfolio](https://github.com/harveenkaur282-web/AWS_proof_of_work_portfolio) | Dedicated cloud portfolio for AWS infrastructure, serverless projects, deployment documentation and AWS learning. |
-| [Customer Support AI Agent — Bedrock AgentCore](https://github.com/harveenkaur282-web/ai-support-agent) | Deployed agent with order tracking, refunds, RAG, cross-session memory, code execution and browser access; six end-to-end tests documented. Built as part of the Udacity Future AWS Agent Engineer Nanodegree. |
-| [S3 + CloudFront Website Hosting](https://github.com/harveenkaur282-web/Website-Hosting-with-Amazon-S3-and-CloudFront) | Private S3 origin, CloudFront delivery, HTTPS and Origin Access Control. |
-| [AWS Polly Text-to-Speech](https://github.com/harveenkaur282-web/aws-polly-text-to-speech) | Serverless text-to-speech workflow using Lambda and Amazon Polly. |
-| [EC2 Web App Setup Documentation](https://github.com/harveenkaur282-web/AWS_proof_of_work_portfolio) | Hands-on EC2 web-application setup documented in the AWS portfolio repository. |
-| [Multi-Agent E-commerce RAG on AWS](https://github.com/harveenkaur282-web/Multi-Agent-Ecommerce-RAG) | **In progress:** orchestrator and specialist agents, multi-Knowledge-Base RAG, AgentCore, Guardrails and observability. |
+| [Customer Support AI Agent — Amazon Bedrock AgentCore](https://github.com/harveenkaur282-web/ai-support-agent) | Deployed agent for order tracking, refunds, policy RAG, cross-session memory, loyalty calculations, and browser access. Includes six end-to-end tests against the deployed agent. |
+| [AWS Proof-of-Work Portfolio](https://github.com/harveenkaur282-web/AWS_proof_of_work_portfolio) | Dedicated collection of AWS infrastructure, serverless, deployment, and cloud-learning projects. |
+| [S3 + CloudFront Website Hosting](https://github.com/harveenkaur282-web/Website-Hosting-with-Amazon-S3-and-CloudFront) | Private S3 origin, CloudFront delivery, HTTPS, and Origin Access Control. |
+| [AWS Polly Text-to-Speech](https://github.com/harveenkaur282-web/aws-polly-text-to-speech) | Serverless text-to-speech workflow using AWS Lambda and Amazon Polly. |
+| [EC2 Web App Setup](https://github.com/harveenkaur282-web/AWS_proof_of_work_portfolio) | Hands-on EC2 web application setup and deployment documentation. |
 
-### AWS Learning
-- [Getting Started with Amazon Bedrock — AWS Skill Builder](https://skillbuilder.aws/learn/63KTRM86DQ/amazon-bedrock-getting-started/SC2Y3HMAUE)
-- [Fundamentals of Generative AI — AWS Skill Builder](https://skillbuilder.aws/learn/FKXM21R555/fundamentals-of-generative-ai/ZFX96NREH4)
-- **Udacity Future AWS Agent Engineer Nanodegree** — agent engineering work, including the deployed support agent.
-
-## Hackathon & Challenge Projects
+## Hackathons & Technical Challenges
 
 | Project | Result / focus |
 |---|---|
 | [Off-Road Semantic Scene Segmentation](https://github.com/harveenkaur282-web/Semantic-Scene-Segmentation) | Duality AI challenge finalist, among 250+ participants/teams out of 900+. Fine-tuned SegFormer-B2 for pixel-level terrain segmentation; reported test mIoU: **0.5155**. |
-| [Chihuahua vs Muffin — 3LC](https://github.com/harveenkaur282-web/Chihuahua-vs-Muffin-Classification-3LC) | Computer-vision classification project using ResNet-18 and 3LC experiment tracking in a challenge setting. |
-| [Multi-Vehicle Detection — 3LC](https://github.com/harveenkaur282-web/3LC-Multi-Vehicle-detection-challenge) | Computer-vision challenge repository focused on multi-vehicle detection. |
+| [Chihuahua vs Muffin — 3LC](https://github.com/harveenkaur282-web/Chihuahua-vs-Muffin-Classification-3LC) | Computer-vision classification using ResNet-18 and 3LC experiment tracking. |
+| [Multi-Vehicle Detection — 3LC](https://github.com/harveenkaur282-web/3LC-Multi-Vehicle-detection-challenge) | Computer-vision challenge work focused on multi-vehicle detection. |
+
+## Additional Projects
+
+- [Time-Series Stock Analysis](https://github.com/harveenkaur282-web/Data-Driven-Stock-Analysis-using-Time-Series-Models-on-StockGro) — NSE stock forecasting and comparison of statistical and deep-learning models, including ARIMA, Prophet, LSTM, GRU, and Transformers.
+- [Fake Review / Product Review Sentiment Analysis](https://github.com/harveenkaur282-web/product-review-sentiment-analysis) — NLP classification and review analysis.
+
+## Education & Professional Learning
+
+- **B.Tech in Computer Science & Engineering (AI/ML)** — Amity University, Noida (2024–2028).
+- **Udacity Future AWS Agent Engineer Nanodegree — Completed.** Hands-on agent engineering with Amazon Bedrock AgentCore, Strands Agents, tool integration, RAG, memory, deployment, and end-to-end testing. [Capstone project](https://github.com/harveenkaur282-web/ai-support-agent).
+- [Amazon Bedrock Getting Started — AWS Skill Builder](https://skillbuilder.aws/learn/63KTRM86DQ/amazon-bedrock-getting-started/SC2Y3HMAUE).
+- [Fundamentals of Generative AI — AWS Skill Builder](https://skillbuilder.aws/learn/FKXM21R555/fundamentals-of-generative-ai/ZFX96NREH4).
 
 ## Technical Skills
 
 - **Languages:** Python, C++, SQL
-- **ML/DL:** PyTorch, TensorFlow/Keras, scikit-learn, NumPy, pandas
-- **LLM Engineering:** RAG, embeddings, vector search, reranking, LLM APIs, agentic workflows
-- **Computer Vision:** Transformers, semantic segmentation, image classification, model evaluation
-- **Cloud & Dev Tools:** AWS (EC2, S3, CloudFront, Lambda, IAM, CloudWatch, Bedrock/AgentCore), Docker, Kubernetes, Linux, Git/GitHub, FastAPI, Streamlit
+- **AI/ML:** PyTorch, TensorFlow/Keras, scikit-learn, NumPy, pandas, computer vision, semantic segmentation
+- **LLM & Agent Engineering:** RAG, embeddings, hybrid retrieval, reranking, evaluation, multi-agent orchestration, tool use, agent memory
+- **Backend & Data:** FastAPI, REST APIs, PostgreSQL, pgvector, Redis, Streamlit
+- **Cloud & DevOps:** AWS (EC2, S3, CloudFront, Lambda, IAM, CloudWatch, Bedrock/AgentCore), Docker, Kubernetes, Linux, Git/GitHub, GitHub Actions
 
 ## Open-Source Contributions
-
-Selected contributions to community projects:
 
 <!-- OSS_CONTRIBUTIONS_START -->
-
-## Open-Source Contributions
 
 **[CinderPeak](https://github.com/SharonIV0x86/CinderPeak) (CinderPeak is a fast and efficient, open-source C++ graph library designed to handle directed, undirected, and mixed graphs with customizable vertex and edge types.)**
 
@@ -80,10 +113,9 @@ Selected contributions to community projects:
 
 * [#50](https://github.com/Charushi06/StudyPlan/pull/50): feat: add lightweight NLP module for date extraction from raw text (closes #15) NSoC'26
 
-**[VYOM](https://github.com/Th-Shivam/VYOM) (VYOM (Virtual Yet Omnipotent Machine) is a futuristic AI-powered personal assistant , inspired by J.A.R.V.I.S. from Iron Man.  Designed to simplify your digital life, VYOM uses advanced language models and browser automation to handle complex tasks with simple voice or text commands.)**
+**[VYOM](https://github.com/Th-Shivam/VYOM) (VYOM (Virtual Yet Omnipotent Machine) is a futuristic AI-powered personal assistant , inspired by J.A.R.V.I.S. from Iron Man. Designed to simplify your digital life, VYOM uses advanced language models and browser automation to handle complex tasks with simple voice or text commands.)**
 
-* [#42](https://github.com/Th-Shivam/VYOM/pull/42): Centralize configuration for model names and file paths, issue #33 
-
+* [#42](https://github.com/Th-Shivam/VYOM/pull/42): Centralize configuration for model names and file paths, issue #33
 
 <!-- OSS_CONTRIBUTIONS_END -->
 
@@ -99,7 +131,7 @@ Selected contributions to community projects:
 
 <div align="center">
 
-If you're building something in AI/ML, agentic systems, software engineering, or cloud engineering, feel free to connect.
+If you're building something in AI engineering, agentic systems, backend software, or cloud engineering, feel free to connect.
 
 **[github.com/harveenkaur282-web](https://github.com/harveenkaur282-web)**
 
