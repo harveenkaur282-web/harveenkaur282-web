@@ -6,7 +6,7 @@
 
 I build AI engineering systems, multi-agent applications, RAG pipelines, and cloud-native software. My work focuses on **agentic AI, retrieval systems, backend engineering, and AWS cloud development**.
 
-[LinkedIn](https://www.linkedin.com/in/harveen-k-ab8347355) · [GitHub Repositories](https://github.com/harveenkaur282-web?tab=repositories) · [AWS Portfolio](https://github.com/harveenkaur282-web/AWS_proof_of_work_portfolio)
+[LinkedIn](https://www.linkedin.com/in/harveenkaur2827355) · [GitHub Repositories](https://github.com/harveenkaur282-web?tab=repositories) · [AWS Portfolio](https://github.com/harveenkaur282-web/AWS_proof_of_work_portfolio)
 
 </div>
 
@@ -104,8 +104,9 @@ Working on METEORA gave me exposure to the engineering challenges behind a real-
 - **Languages:** Python, C++, SQL
 - **AI/ML:** PyTorch, TensorFlow/Keras, scikit-learn, NumPy, pandas, computer vision, semantic segmentation
 - **LLM & Agent Engineering:** RAG, embeddings, hybrid retrieval, reranking, evaluation, multi-agent orchestration, tool use, agent memory
-- **Backend & Data:** FastAPI, REST APIs, PostgreSQL, pgvector, Redis, Streamlit
-- **Cloud & DevOps:** AWS (EC2, S3, CloudFront, Lambda, IAM, CloudWatch, Bedrock/AgentCore), Docker, Kubernetes, Linux, Git/GitHub, GitHub Actions
+- **Backend & Databases:** FastAPI, REST APIs, PostgreSQL, pgvector, DynamoDB, Neo4j, Redis, Streamlit
+- **Web Technologies:** HTML, CSS
+- **Cloud & DevOps:** AWS (EC2, S3, CloudFront, Lambda, IAM, DynamoDB, CloudWatch, Bedrock/AgentCore), Docker, Kubernetes, Linux, Git/GitHub, GitHub Actions
 
 ## Open-Source Contributions
 
